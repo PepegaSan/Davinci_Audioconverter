@@ -376,10 +376,8 @@ no GUI involved), run `py -3 diag_scripting.py`.
 
 ## Licence
 
-This project's own source code is released under the **MIT License** —
-see [LICENSE](LICENSE) for the full text. In short: use, modify,
-redistribute and fork freely, including commercially, as long as the
-copyright notice stays with the code.
+This project's own source code is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
+Include the required notices and preserve the exclusion in Section 2 when redistributing the project.
 
 ### Third-party components
 
